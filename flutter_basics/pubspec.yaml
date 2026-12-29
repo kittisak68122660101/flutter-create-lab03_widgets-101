@@ -1,0 +1,20 @@
+name: lab03_widgets
+# ...
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/          # ทั้งโฟลเดอร์
+    # - assets/data/menu.json # เฉพาะไฟล์ (เปิดใช้เมื่อมีไฟล์นี้)
+
+  fonts:
+    - family: Sarabun
+      fonts:
+        - asset: assets/fonts/Sarabun-Regular.ttf
+        - asset: assets/fonts/Sarabun-Bold.ttf
+          weight: 700
